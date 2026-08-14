@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang = "ja">
+
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <meta charset = "UTF-8">
+        <title>ぱんみっけ！</title>
+    </head>
+
+    <body>
+      <header class="hero">
+        <h1>ぱんみっけ！</h1>
+        <p>今日の気分に、焼きたてを。</p>
+
+        <div class="search-area">
+          <input
+            type="text"
+            placeholder="食べたいパンを入力（例：クロワッサン）"
+          >
+          <button>パンを探す</button>
+        </div>
+      </header>
+
+      <main>
+          <div class="tabs">
+            <button class="tab-button active" data-tab="topic">
+              トピックパン
+            </button>
+        
+            <button class="tab-button" data-tab="shop">
+              おすすめのパン屋
+            </button>
+        
+            <button class="tab-button" data-tab="search">
+              パンを探す
+            </button>
+          </div>
+      
+            <section id="topic" class="tab-content active">
+              <h2>今週のトピックパン</h2>
+                    
+                <div class="card-grid">
+                    <a class="item-card" href="bread.html?bread=croissant">
+                    <img src="croissant.jpg" alt="クロワッサン">
+                    <h3>クロワッサン</h3>
+                    <p>バター香る、サクサク食感。</p>
+                  </a>
+                
+                    <a class="item-card" href="bread.html?bread=melonpan">
+                      <img src="melonpan.jpg" alt="メロンパン">
+                      <h3>メロンパン</h3>
+                      <p>ふわふわ生地と甘いクッキー。</p>
+                    </a>
+                
+                    <a class="item-card" href="bread.html?bread=curry-pan">
+                      <img src="curry-pan.jpg" alt="カレーパン">
+                      <h3>カレーパン</h3>
+                      <p>スパイスが香る人気の揚げパン。</p>
+                    </a>
+                
+                    <a class="item-card" href="bread.html?bread=shokupan">
+                      <img src="shokupan.jpg" alt="食パン">
+                      <h3>食パン</h3>
+                      <p>毎朝食べたい、もっちり食感。</p>
+                    </a>
+                
+                    <a class="item-card" href="bread.html?bread=baguette">
+                      <img src="baguette.jpg" alt="バゲット">
+                      <h3>バゲット</h3>
+                      <p>香ばしく、噛むほどおいしい。</p>
+                    </a>
+                
+                    <a class="item-card" href="bread.html?bread=chocolate-pan">
+                      <img src="chocolate-pan.jpg" alt="チョコパン">
+                      <h3>チョコパン</h3>
+                      <p>とろけるチョコがたっぷり。</p>
+                    </a>
+                </div>
+            </section>
+      
+            <section id="shop" class="tab-content">
+              <h2>おすすめのパン屋さん</h2>
+
+              <div class="card-grid">
+                <button class="item-card">
+                  <img src="bakery-sunny.jpg" alt="Bakery Sunnyの店内">
+                  <h3>Bakery Sunny</h3>
+                  <p>ふわふわ食パンが人気のお店。</p>
+                </button>
+            
+                <button class="item-card">
+                  <img src="pain-march.jpg" alt="Pain Marchのパン">
+                  <h3>Pain March</h3>
+                  <p>季節のデニッシュが楽しめるお店。</p>
+                </button>
+            
+                <button class="item-card">
+                  <img src="mugi-bakery.jpg" alt="麦のパン屋の店内">
+                  <h3>麦のパン屋</h3>
+                  <p>国産小麦にこだわったベーカリー。</p>
+                </button>
+              </div>
+            </section>
+      
+          <section id="search" class="tab-content">
+            <h2>パンの種類から探す</h2>
+        
+            <div class="bread-card">
+              <p>🥖 ハードパン　🥐 クロワッサン　🍞 食パン</p>
+              <p>🍛 カレーパン　🍫 チョコパン　🧀 チーズパン</p>
+            </div>
+          </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
