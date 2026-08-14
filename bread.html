@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>パンを探す | ぱんみっけ！</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="detail-page">
+    <a class="back-link" href="Pankuru.html">← トップへ戻る</a>
+
+    <h1 id="bread-title">パンを探す</h1>
+    <p id="bread-description">取り扱いのあるパン屋さんを探せます。</p>
+
+    <section class="filter-box">
+      <h2>地域で絞り込む</h2>
+
+      <div class="filter-row">
+        <label>
+          都道府県
+          <select id="prefecture">
+            <option value="">すべて</option>
+            <option value="東京都">東京都</option>
+            <option value="神奈川県">神奈川県</option>
+            <option value="埼玉県">埼玉県</option>
+          </select>
+        </label>
+
+        <label>
+          地域
+          <select id="area">
+            <option value="">すべて</option>
+            <option value="渋谷区">渋谷区</option>
+            <option value="世田谷区">世田谷区</option>
+            <option value="横浜市">横浜市</option>
+            <option value="川口市">川口市</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section>
+      <h2>取り扱いのあるお店</h2>
+      <p id="result-count"></p>
+
+      <div id="shop-list" class="shop-list"></div>
+    </section>
+  </main>
+
+  <script src="bread.js"></script>
+</body>
+</html>
